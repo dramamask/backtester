@@ -4,3 +4,4 @@ __pycache__/
 *.py[cod]
 /data/*.parquet
 /src/stock_price_store.egg-info
+.env

@@ -17,6 +17,10 @@ dependencies = [
 dev = [
     "pytest>=8.0",
 ]
+dashboard = [
+    "plotly>=5.24",
+    "streamlit>=1.40",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -53,6 +53,18 @@ def get_sync_plan() -> list[tuple[str, str]]:
   return plan
 
 
+def get_earliest_date(symbol: str) -> str:
+  """Return the first date to use when refreshing a ticker's full history."""
+  with sqlite3.connect(DB_PATH) as conn:
+    row = conn.execute(
+        "SELECT earliest_date FROM tickers WHERE symbol = ?",
+        (symbol.upper(),),
+    ).fetchone()
+  if row is None:
+    raise ValueError(f"Ticker {symbol.upper()} is not in the watchlist")
+  return row[0] or DEFAULT_EARLIEST_DATE
+
+
 def mark_synced(symbol: str, earliest_date: str, latest_date: str):
   """Update metadata after saving the Parquet file."""
   now = datetime.now().isoformat(timespec="seconds")

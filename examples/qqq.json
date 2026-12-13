@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-09T00:00:00.000Z",
+    "close": 653.69,
+    "high": 655.39,
+    "low": 641.4,
+    "open": 646.68,
+    "volume": 44792401,
+    "adjClose": 653.69,
+    "adjHigh": 655.39,
+    "adjLow": 641.4,
+    "adjOpen": 646.68,
+    "adjVolume": 44792401,
+    "divCash": 0.0,
+    "splitFactor": 1.0
+  },
+  {
+    "date": "2026-12-10T00:00:00.000Z",
+    "close": 632.6,
+    "high": 657.43,
+    "low": 631.66,
+    "open": 646.71,
+    "volume": 58733389,
+    "adjClose": 632.6,
+    "adjHigh": 657.43,
+    "adjLow": 631.66,
+    "adjOpen": 646.71,
+    "adjVolume": 58733389,
+    "divCash": 0.0,
+    "splitFactor": 1.0
+  }
+]
